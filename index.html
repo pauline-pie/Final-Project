@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Flow</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="assets/logo/icon.png">
+    <script src="js/app.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <div class="img">
+                    <img src="assets/logo/icon.png" alt="">
+                </div>    
+                <span>Simple Task Manager System</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav" id="home-link">Home</a>
+                <a href="#board" class="nav" id="board-link">My Board</a>
+                <a href="#about" class="nav" id="about-link">About us</a>
+                <button class="logout-btn">LOGOUT</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section class="home-sect" id="home">
+
+            <div class="home-hero">
+                <div class="home-text">
+                    <h1 class="home-headline">
+                        Manage your tasks <br><span class="home-accent">In a smart way</span>
+                    </h1>
+                    <p class="home-desc">
+                        This system helps you organize your work into clear stages — so nothing slips through the cracks.
+                    </p>
+                </div>
+
+                <div class="home-preview">
+                    <div class="preview-col">
+                        <h3 class="preview-col-title">TO DO</h3>
+                        <div class="preview-task">Design Homepage</div>
+                        <div class="preview-task">Write Report</div>
+                    </div>
+                    <div class="preview-col">
+                        <h3 class="preview-col-title">IN PROGRESS</h3>
+                        <div class="preview-task">Build the app</div>
+                    </div>
+                    <div class="preview-col">
+                        <h3 class="preview-col-title">DONE</h3>
+                        <div class="preview-task preview-task--done">Plan project ✓</div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="home-divider">
+
+            <div class="home-features">
+                <div class="feature-card">
+                    <span class="feature-icon">📝</span>
+                    <strong>Streamline</strong>
+                    <p>Divide your workflow into To Do, In Progress, and Completed columns for ultimate visibility.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">⚡</span>
+                    <strong>Peak Productivity</strong>
+                    <p>Eliminate the noise and focus on what matters most — total clarity, zero distractions.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">💾</span>
+                    <strong>Auto Saved</strong>
+                    <p>Your progress is secured instantly. Pick up exactly where you left off, every time.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Board Section -->
+        <section class="board-sec" id="board">
+            <div class="board-header">
+                <div id="header-left">
+                    <h1>Task Manager</h1>
+                </div>
+                <div id="header-right">
+                    <h2>My Board</h2>
+                    <span class="task-counter" id="total-counter">0 tasks</span>
+                </div>
+            </div>
+            <div class="column" id="col-todo">
+                <div class="column-header">
+                    <h2>To Do's</h2>
+                    <div class="column-actions">
+                        <span class="task-counter" id="count-todo">0</span>
+                        <button class="btn-add">Add</button>
+                    </div>
+                </div>
+            </div>
+            <div class="column" id="col-inprogress">
+                <div class="column-header">
+                    <h2>In Progress</h2>
+                    <div class="column-actions">
+                        <span class="task-counter" id="count-inprogress">0</span>
+                        <button class="btn-add">Add</button>
+                    </div>
+                </div>
+            </div>
+            <div class="column" id="col-done">
+                <div class="column-header">
+                    <h2>Done</h2>
+                    <div class="column-actions">
+                        <span class="task-counter" id="count-done">0</span>
+                        <button class="btn-add">Add</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-sec" id="about">
+
+            <h1 class="about-title">About <span class="about-accent">Project Task Management Board</span></h1>
+            <p class="about-desc">A simple, clean task manager built for our class project to help students stay organized.</p>
+
+            <hr class="about-divider">
+
+            <div class="about-info-grid">
+                <div class="about-info-card">
+                    <span>What is this project?</span><br><br>
+                    Our Project Task Management System Board is a platform we built to help our team stay organized and keep track of all our assignments in one place. We created this tool to make collaboration easier, allowing us to monitor our progress on different tasks and ensure we hit our deadlines without the usual group project confusion.
+                </div>
+                <div class="about-info-card">
+                    <span>Who built this?</span><br><br>
+                    The website is built by students of BSIT 2nd year Block 3 for their final project in Integrative Programming and Web System Technologies.
+                </div>
+                <div class="about-info-card">
+                    <span>How it works</span><br><br>
+                    Our board works by breaking down the whole project into smaller, manageable tasks that move through different 
+                    stages. First, we list everything that needs to be done in the To Do column. As we start working, we move those tasks to In Progress, and finally to Done once they are finished. This way, everyone in the team can see exactly what’s being worked on, who is responsible for what, and how much we have left to do before the deadline.
+                </div>
+                <div class="about-info-card">
+                    <span>Why use it?</span><br><br>
+                    We built this system to keep our group work organized and make sure we never miss a deadline. By moving tasks from "To Do" to "Done," we can easily see how much progress we’ve made and who is working on what, which helps us avoid the stress of messy group chats and last-minute rushing.
+                </div>
+            </div>
+
+            <hr class="about-divider">
+
+            <section class="about-team">
+                <h2 class="about-team-intro">Meet our dedicated team of creators</h2>
+                <div class="about-team-roster">
+
+                    <div class="about-member-card">
+                        <div class="about-member-header">
+                            <img src="assets/profile-pictures/pau.png" alt="Member 1" class="about-member-avatar">
+                            <div class="about-member-meta">
+                                <h3>Pauline Mazo</h3>
+                                <p class="about-member-role">Front End Developer</p>
+                            </div>
+                        </div>
+                        <div class="about-member-bio">Description ng member</div>
+                        <a href="CV/pauline-mazo/index.html" class="about-member-btn">View CV</a>
+                    </div>
+
+                    <div class="about-member-card">
+                        <div class="about-member-header">
+                            <img src="assets/profile-pictures/lota.jpg" alt="Member 2" class="about-member-avatar">
+                            <div class="about-member-meta">
+                                <h3>Leslie Lota</h3>
+                                <p class="about-member-role">Front End Developer</p>
+                            </div>
+                        </div>
+                        <div class="about-member-bio">Description ng member</div>
+                        <a href="CV/leslie-lota/index.html" class="about-member-btn">View CV</a>
+                    </div>
+
+                    <div class="about-member-card">
+                        <div class="about-member-header">
+                            <img src="assets/profile-pictures/montesa.png" alt="Member 3" class="about-member-avatar">
+                            <div class="about-member-meta">
+                                <h3>Jaisel Montesa</h3>
+                                <p class="about-member-role">Front End Developer</p>
+                            </div>
+                        </div>
+                        <div class="about-member-bio">Description ng member</div>
+                        <a href="CV/jaisel-montesa/index.html" class="about-member-btn">View CV</a>
+                    </div>
+
+                    <div class="about-member-card">
+                        <div class="about-member-header">
+                            <img src="assets/profile-pictures/bassam.jpg" alt="Member 4" class="about-member-avatar">
+                            <div class="about-member-meta">
+                                <h3>Bassam Abdulcader</h3>
+                                <div class="about-member-role">taga luto ng pancit canton</div>
+                            </div>
+                        </div>
+                        <p class="about-member-bio">PABUHAT SA GRUPO!!</p>
+                        <a href="CV/bassam-abdulcader/index.html" class="about-member-btn">View CV</a>
+                    </div>
+
+                </div>
+            </section>
+
+            <hr class="about-divider">
+
+            <section class="subPages">
+                <a href="subpages/user-agreement.html">USER AGREEMENT</a>
+                <span>|</span>
+                <a href="subpages/privacy-policy.html">PRIVACY AND POLICY</a>
+            </section>
+
+        </section>
+
+    </main>
+
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Add Task</h3>
+                <button class="modal-close" id="modal-close">✕</button>
+            </div>
+            <div class="modal-body">
+                <label>Title</label>
+                <input type="text" id="modal-title" placeholder="Enter task title..." />
+                <label>Description</label>
+                <textarea id="modal-desc" placeholder="Enter description (optional)..."></textarea>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-cancel" id="btn-cancel">Cancel</button>
+                <button class="btn-confirm">Add Task</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
